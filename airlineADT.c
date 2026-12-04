@@ -61,6 +61,7 @@ static tAirlineNode orderRec(tAirlineNode first, int * changed)
         return aux2;
     }
     first->next=orderRec(first->next, changed);
+    return first;
 }
 
 void orderAirlines(airlineADT airl)
