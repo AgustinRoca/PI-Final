@@ -1,0 +1,21 @@
+# Build
+main
+*.o
+
+# Salida del programa
+movs_aeropuerto.csv
+movs_internacional.csv
+semanal.csv
+aerop_detalle.csv
+movs_internacion5.csv
+aerolinea.csv
+movimiento.csv
+!tests/expected/*.csv
+
+# Datos de entrada (no se incluyen en el repositorio)
+/eana1401-1802.csv
+/aeropuertos_detalle.csv
+
+.DS_Store
+.vscode/
+.idea/
