@@ -15,7 +15,7 @@ de aeropuertos de Argentina y, para el año pedido, genera siete archivos CSV co
 | `aerolinea.csv`          | Movimientos por aerolínea, de mayor a menor                               |
 | `movimiento.csv`         | Movimientos por tipo (aterrizaje/despegue) y clasificación (cabotaje/internacional) |
 
-Autores: Agustín Roca ([@AgustinRoca](https://github.com/AgustinRoca)), [@Tanis016](https://github.com/Tanis016) y
+Autores: Agustín Roca ([@AgustinRoca](https://github.com/AgustinRoca)), Tanis016 y
 [@Ger-Martinez](https://github.com/Ger-Martinez).
 
 ## Compilar y ejecutar
