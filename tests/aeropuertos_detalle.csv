@@ -1,0 +1,4 @@
+local;oaci;iata;tipo;denominacion;coordenadas;latitud;longitud;elev;uom_elev;ref;distancia_ref;direccion_ref;condicion;control;region;fir;uso;trafico;sna;concesionado;provincia;inhab
+AER;SABE;AEP;Aerodromo;AEROPARQUE JORGE NEWBERY;x;-34.55;-58.41;6;Metros;CABA;2;N;PUBLICO;CONTROL;RACE;SAEF;CIVIL;Nacional;SI;SI;CABA;NO
+EZE;SAEZ;EZE;Aerodromo;EZEIZA;x;-34.82;-58.53;20;Metros;EZEIZA;3;S;PUBLICO;CONTROL;RACE;SAEF;CIVIL;Internacional;SI;SI;BUENOS AIRES;NO
+XYZ;;;Helipuerto;SIN OACI;x;0;0;0;Metros;X;0;N;PRIVADO;NO;X;X;CIVIL;;NO;NO;X;NO

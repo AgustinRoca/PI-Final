@@ -1,0 +1,5 @@
+Fecha;Hora UTC;Clase de Vuelo;Clasificacion Vuelo;Tipo de Movimiento;Origen OACI;Destino OACI;Aerolinea Nombre;Aeronave
+01/05/2018;10:00;Regular;Cabotaje;Despegue;SABE;SAEZ;Aerolineas Argentinas;B737
+01/05/2018;12:00;Regular;Cabotaje;Aterrizaje;SAEZ;SABE;Aerolineas Argentinas;B737
+02/05/2018;09:00;Regular;Internacional;Despegue;SAEZ;SCEL;LAN;A320
+15/03/2017;09:00;Regular;Internacional;Despegue;SAEZ;SCEL;LAN;A320
