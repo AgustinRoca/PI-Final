@@ -40,7 +40,7 @@ tFlight readFlight(FILE * flights, const char * year)
 	char * aux;
 	if(fgets(line, MAX_LINE, flights) && line[0]!='\n')
 	{
-		tFlight resp=malloc(sizeof(*resp));
+		tFlight resp=calloc(1, sizeof(*resp));
 		int pos=0;
 		//FECHA
 		aux=readField(line, ';', &pos);
@@ -121,7 +121,7 @@ tAirport readAirport(FILE * airports)
 
 		//CONDICION
 		aux=readField(line, ';', &pos);
-		resp->condition=(aux[1]=='U')?1:((aux[1]=='R')?-1:0);
+		resp->condition=(aux[0] && aux[1]=='U')?1:((aux[0] && aux[1]=='R')?-1:0);
 		free(aux);
 
 		//CONTROL REGION FIR USO

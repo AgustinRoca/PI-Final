@@ -29,6 +29,10 @@ main(int argc, char const *argv[])
 
 	if( archA == NULL || archF == NULL)
 	{
+		if (archA != NULL)
+			fclose(archA);
+		if (archF != NULL)
+			fclose(archF);
 		fprintf(stderr, "Error: Alguno de los archivos no se pudo abrir\n");
 		return 3;
 	}
@@ -50,6 +54,8 @@ main(int argc, char const *argv[])
 	airlineADT airline = newAirlineList();
     addAirports( airport , archA );
     addMovements( airport , inter , airline , archF , argv[1]);
+	fclose(archA);
+	fclose(archF);
 	fillInter(inter, airport);
 	orderAirlines(airline);
 

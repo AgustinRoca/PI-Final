@@ -65,7 +65,12 @@ void addAirports ( airportADT ap , FILE * a )
         if(toAdd -> oaci[0])
         {
             ap -> first = addAirportRec ( ap -> first , toAdd );
-        } else free(toAdd);
+        } else {
+            free(toAdd -> oaci);
+            free(toAdd -> name);
+            freeDestination(toAdd -> destinations);
+            free(toAdd);
+        }
         toAdd = readAirport( a );
     }
 }
@@ -188,6 +193,9 @@ void addMovements( airportADT airportList , internationalADT interList, airlineA
                 }
             }
         }
+		free(toAdd->orOaci);
+		free(toAdd->dstOaci);
+		free(toAdd->airline);
 		free(toAdd);
     }
 	return;
@@ -232,6 +240,7 @@ void freeAirport ( airportADT airport)
 		free (aux1->airport->oaci);
 		free (aux1->airport->name);
 		freeDestination (aux1->airport->destinations);
+		free (aux1->airport);
 		aux2 = aux1;
 		aux1 = aux1->next;
 		free (aux2);
