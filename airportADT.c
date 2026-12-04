@@ -179,7 +179,7 @@ void addMovements( airportADT airportList , internationalADT interList, airlineA
             {
 				if ( strcmp( aux -> airport -> oaci , toAdd -> orOaci ) == 0 ){
                     ( aux -> airport -> takeOffs )++;
-										aux->airport->destinations= addDestination( aux -> airport -> destinations, toAdd-> orOaci,-1);
+										aux->airport->destinations= addDestination( aux -> airport -> destinations, toAdd-> dstOaci,-1);
                 }
                 if ( strcmp( aux -> airport -> oaci , toAdd -> dstOaci ) == 0 ){
                     ( aux -> airport -> landings)++;

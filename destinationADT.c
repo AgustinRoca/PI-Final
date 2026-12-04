@@ -38,7 +38,7 @@ static tDestinationNode addDestinationRec ( tDestinationNode first , char * oaci
     } else if ( strcmp ( first -> destination -> oaci , oaci ) == 0 ) {
         if ( mov == -1 )
             ( first -> destination -> takeOffs )++;
-        else if ( mov = 1 )
+        else if ( mov == 1 )
             ( first -> destination -> landings )++;
         return first;
     }
